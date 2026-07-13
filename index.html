@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern File Uploader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="glass-card uploader-container">
+        <div class="header">
+            <h2>Media Upload</h2>
+            <p>Securely upload your visual assets</p>
+        </div>
+
+        <div id="drop-zone" class="drop-zone">
+            <div class="icon">
+                <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="17 8 12 3 7 8"></polyline>
+                    <line x1="12" y1="3" x2="12" y2="15"></line>
+                </svg>
+            </div>
+            <p class="primary-text">Drag & drop files or <span class="browse-btn">Browse</span></p>
+            <p class="secondary-text">Supported: JPG, PNG, GIF (Max 5MB)</p>
+            <input type="file" id="file-input" accept="image/jpeg, image/png, image/gif" multiple hidden>
+        </div>
+
+        <div id="status-message" class="status-message info">Waiting for files...</div>
+
+        <div id="progress-container" class="progress-container" hidden>
+            <div id="progress-bar" class="progress-bar"></div>
+        </div>
+
+        <div id="gallery" class="gallery"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
